@@ -35,7 +35,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [Electric Car Temperature Predictor](https://github.com/SubhrajeetSikdar/Electric-Car-Tempertaure-Predictor-using-Deep-Learning-) | Deep learning model that predicts electric car temperature | Python, TensorFlow |
+| [Electric Motor Temperature Predictor](https://github.com/SubhrajeetSikdar/Electric-Car-Tempertaure-Predictor-using-Deep-Learning) | CNN-based regression model that predicts electric motor temperature from sensor and operational data, supporting thermal monitoring and predictive maintenance (Kaggle Electric Motor Temperature dataset) | Python, PyTorch, Deep Learning |
 | *Add project name* | *One-line description* | *Stack* |
 | *Add project name* | *One-line description* | *Stack* |
 
@@ -79,6 +79,7 @@
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
 ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
