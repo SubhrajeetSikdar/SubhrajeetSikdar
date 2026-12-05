@@ -36,8 +36,8 @@
 | Project | Description | Tech |
 |---|---|---|
 | [Electric Motor Temperature Predictor](https://github.com/SubhrajeetSikdar/Electric-Car-Tempertaure-Predictor-using-Deep-Learning) | CNN-based regression model that predicts electric motor temperature from sensor and operational data, supporting thermal monitoring and predictive maintenance (Kaggle Electric Motor Temperature dataset) | Python, PyTorch, Deep Learning |
-| *Add project name* | *One-line description* | *Stack* |
-| *Add project name* | *One-line description* | *Stack* |
+| [Virtual-Memory-Management-System](https://github.com/SubhrajeetSikdar/Virtual-Memory-Management-System) | A modular Python-based Virtual Memory Management System simulating OS memory allocation and address translation. Featuring core VMM logic (`vmm.py`), utilities, and an advanced memory management module, this project models page tables, page fault handling, and memory replacement strategies to demonstrate efficient memory virtualization. | Python, Multi-threading, Unit Test |
+| [Web-Crawler-and-Search-Engine](https://github.com/SubhrajeetSikdar/Web-Crawler-and-Search-Engine) | Developed a Python-based web crawler and search engine to automatically collect, index, and organize web page content. Implemented URL crawling, text extraction, keyword-based search, and result ranking to help users retrieve relevant information efficiently. Project demonstrates web scraping, data processing, indexing, and search functionality. | Python, FastAPI, Database |
 
 👉 All repositories: [github.com/SubhrajeetSikdar?tab=repositories](https://github.com/SubhrajeetSikdar?tab=repositories)
 
